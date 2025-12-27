@@ -1,0 +1,7 @@
+{
+  "name": "vi-slam-self-study",
+  "private": true,
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}

@@ -1,0 +1,23 @@
+name: Link Check
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link check
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >
+            --no-progress
+            --verbose
+            --exclude-mail
+            --accept 200,206,429
+            "README.md"
+            "roadmap.md"
+            "notes/**/*.md"
